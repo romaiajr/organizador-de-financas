@@ -1,6 +1,5 @@
 # Miscellaneous
 *.class
-*.lock
 *.log
 *.pyc
 *.swp
@@ -60,6 +59,7 @@ unlinked_spec.ds
 **/android/**/GeneratedPluginRegistrant.java
 **/android/key.properties
 *.jks
+*.keystore
 
 # iOS/XCode related
 **/ios/**/*.mode1v3
@@ -110,6 +110,22 @@ unlinked_spec.ds
 
 # Coverage
 coverage/
+
+# Local financial data and exports (never commit personal records)
+/local-data/
+/exports/
+/backups/
+
+# Editor-local state
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/launch.json
+
+# Keep application dependency versions reproducible
+!pubspec.lock
 
 # Symbols
 app.*.symbols
